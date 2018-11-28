@@ -1,8 +1,6 @@
 # Reviewing / Testing Pull Request
 ### Bring down pull request to your local computer to view and test
 
-_review comments on PR to understand PR purpose is and what to test for_
-
 _in your project folder..._
 
 
